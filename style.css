@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Counter Card */
+.counter {
+  background: #ffffff;
+  padding: 35px 45px;
+  border-radius: 15px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.counter h1 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Count Number */
+#count {
+  font-size: 72px;
+  font-weight: bold;
+  margin: 20px 0 30px;
+  color: #4a4a4a;
+}
+
+/* Buttons Container */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Buttons */
+button {
+  flex: 1;
+  margin: 0 6px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+/* Individual Button Colors */
+#increase {
+  background: #4caf50;
+  color: white;
+}
+
+#decrease {
+  background: #f44336;
+  color: white;
+}
+
+#reset {
+  background: #555;
+  color: white;
+}
+
+/* Hover Effect */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Click Effect */
+button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
